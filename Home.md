@@ -9,7 +9,7 @@
 ## Patching an existing scene
 1. Make sure **Grid settings** for your scene are set in FoundryVTT to those you want to use later. Check _"Grid Size"_, _"Image Dimensions"_ and _"Padding Percentage"_. _"Offset Background"_ needs to be zero. _"Grid Type"_ is recommended to be "Gridless".
 2. Right click your scene in FoundryVTT and choose "Export Data". Save the JSON file just right next to your map image, using the same filename with _.json_ extension instead of _.webp_.
-3. When you override map image with the _Exporter_ script, it will detect the existing scene. A backup of the original JSON will be created, just in case. Then the entire wall-data is inside the JSON is replaced, while keeping everything else as it was.
+3. When you override map image with the _Exporter_ script, it will detect the existing scene. A backup of the original JSON (but not the image) will be created, just in case. Then the entire wall-data inside the JSON is replaced, while keeping everything else as it was.
 4. Right click your scene in FoundryVTT again and choose "Import Data" and have it load the updated JSON.
 
 ## Stacking multiple building floors
