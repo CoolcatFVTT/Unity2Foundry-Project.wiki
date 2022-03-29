@@ -34,7 +34,7 @@ You can also easily add your own types with little coding, check _Scripts\Unity2
 ![image](https://user-images.githubusercontent.com/102434248/160595529-2595bafc-c141-44b9-9745-13771a69a25c.png)
 
 # Door script
-Simple helper script that looks for a _"DoorLeft"_ and _"DoorRight"_ GameObject among its children. By using the "Door Open" checkbox, both sides are moved by the "Movement Range" offset on their X-axis. Also a helper to quickly edit the labels on the door.
+Simple helper script that looks for a _"DoorLeft"_ and _"DoorRight"_ GameObject among its children. By using the "Door Open" checkbox, both sides are moved by the "Movement Range" offset on their X-axis. Also a helper to quickly edit the labels on the door. It goes blindly by name of the GameObjects, so make sure they match.
 
 Note that this currently does not connect to above wall-data generation at all.
 ![image](https://user-images.githubusercontent.com/102434248/160600286-1653f975-5281-4a7d-ac7b-e863cdab75b8.png)
